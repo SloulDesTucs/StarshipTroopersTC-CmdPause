@@ -12,7 +12,7 @@ jobs:
         run: ./source/Build.ps1
       - name: Package
         shell: powershell
-        run: Compress-Archive -LiteralPath 'Starship Troopers TC - CmdPause.exe', 'README.txt' -DestinationPath 'Starship Troopers TC - CmdPause.zip'
+        run: Compress-Archive -LiteralPath 'Starship Troopers TC - CmdPause.exe', 'README.txt', 'LICENSE', 'CHANGELOG.txt' -DestinationPath 'Starship Troopers TC - CmdPause.zip'
       - uses: actions/upload-artifact@v4
         with:
           name: CmdPause Windows
